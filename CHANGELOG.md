@@ -3,6 +3,20 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.49.0 - 2026-12-04
+
+### New
+
+- **Spread Scale**: a Collocation can now spread out as you zoom in. Switch on **Spread when zoomed in**, at the top of the **Stack** tab in the **Details Panel**, and TacTrace picks the furthest-out scale at which no members overlap; you can then type a **Spread Scale**, take it from **Use this view**, or pick again with **Where they fit**. The panel says whether the Collocation is stacked or spread out at the map's current scale, with a button that zooms across its Spread Scale so you can see the other state. Zoomed in to that scale or closer, each member stands at its own position with its own size, offset and rotation, and the members fly apart from the stack and back again (they fade instead when your system asks for reduced motion). A spread-out member is clicked and edited like any other symbol, offset included, and the top of its **Details Panel** names its Collocation, with buttons to select the whole Collocation and to zoom across its Spread Scale. Map sheets and image exports draw each Collocation stacked or spread out at their own scale.
+
+### Fixes
+
+- Ground-sized symbols and Collocations now grow smoothly as you zoom in. Previously they froze for a few frames at each whole zoom level and then snapped to size.
+
+### Under the hood
+
+- Dependencies updated, including tactical-draw 0.39.1.
+
 ## 1.48.0 - 2026-11-28
 
 ### New
