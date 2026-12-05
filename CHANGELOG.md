@@ -3,6 +3,24 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.49.1 - 2026-12-05
+
+### Improvements
+
+- **Spread-out animation**: choose how a Collocation moves between stacked and spread out: **Fly**, **Fade** or **None**. Find it under **Symbols** in the Settings menu; the choice is kept on this device. Fly still fades instead when your system asks for reduced motion.
+- The Settings menu is grouped into **Map**, **Symbols** and **Editing**. Tilting and rotation move into a **Navigation** submenu, pointer location, coordinate format and measurement units share a **Units & coordinates** submenu, and checkbox rows tick at the end of the row.
+- The selection filter can narrow a mixed selection by Collocation: collocated members get a **Collocations** chip of their own, and the filter stays available even when what is left is one Collocation or one item.
+- A Collocation's Bracket leaves more room around its members, so it clears their Halo.
+- On Phosphor, lakes are drawn as a dim outline instead of a glowing coast, and fade in gradually as you zoom in, so a land of many small lakes no longer looks like a coastline.
+
+### Fixes
+
+- The Phosphor archive screen no longer draws fans of doubled scanlines along rivers.
+
+### Under the hood
+
+- Updated tactical-draw to 0.40.0.
+
 ## 1.49.0 - 2026-12-04
 
 ### New
