@@ -3,6 +3,21 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.49.2 - 2026-12-06
+
+### Improvements
+
+- On the **Satellite** basemap, hillshade is now blended into the imagery instead of drawn over it, so the imagery keeps its color instead of turning grey under the shading.
+- **Faster busy maps**: maps with many Graphics pan, zoom and drag much more smoothly. With 500 Graphics in view, moving the map loads about 15 times fewer tiles and no frame takes longer than 50 ms, and zooming no longer redraws Graphics that haven't changed.
+
+### Fixes
+
+- Holding an arrow key or **+**/**-** to move the map no longer pauses after the first step. The map moves smoothly from the moment the key is pressed, and keys held together combine: **→** and **↑** pan diagonally, and **→** and **+** pan and zoom at once.
+
+### Under the hood
+
+- Updated MapLibre GL JS to 6.21 and tactical-draw to 0.40.1.
+
 ## 1.49.1 - 2026-12-05
 
 ### Improvements
