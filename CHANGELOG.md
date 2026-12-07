@@ -3,6 +3,16 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.49.3 - 2026-12-07
+
+### Improvements
+
+- Zooming past symbols drawn at ground size stays smooth: the map no longer stutters while their sharper versions are prepared, and once the map stops they all sharpen at once instead of one after another.
+
+### Under the hood
+
+- Updated the MapLibre adapter to 0.18.6.
+
 ## 1.49.2 - 2026-12-06
 
 ### Improvements
