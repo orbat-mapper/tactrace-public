@@ -3,6 +3,26 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.50.0 - 2026-12-10
+
+### New
+
+- **Airspace corridors**: draw the seven MIL-STD-2525E corridors — Air Corridor, Low-Level Transit Route, Minimum-Risk Route, Safe Lane, Standard Use Army Aircraft Flight Route, Transit Corridor and Special Corridor. A corridor runs through its anchor points at a true ground width, with a numbered ACP circle at each point, a label on every segment, and a box beside the first segment listing its name, width and altitudes. A new corridor starts at a width that suits the zoom it is drawn at, so one drawn over a whole continent is visible straight away. In the **Details Panel**, the width and the minimum and maximum altitudes are shown in the unit the box uses (feet or meters), each altitude with its AGL or MSL datum; an altitude left empty has no row in the box.
+- MilX files with air corridors now import them as corridors at the width the file gives.
+
+### Improvements
+
+- Symbols drawn with a soft halo sharpen quickly after a zoom instead of staying blurry for several seconds, and the map no longer stalls while they are prepared.
+
+### Fixes
+
+- A number typed into the **Details Panel** is kept exactly as typed. Previously some fields shifted it onto their step, so typing 50000 could store 50001.
+- Control measures that cross the 180° meridian are drawn the short way instead of around the whole world, and a point dragged across it stays with the rest of the measure.
+
+### Under the hood
+
+- Updated control-measures to 0.49.0, tactical-draw to 0.41.0 and the MapLibre adapter to 0.18.9.
+
 ## 1.49.3 - 2026-12-07
 
 ### Improvements
