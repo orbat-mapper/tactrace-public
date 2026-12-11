@@ -3,6 +3,20 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.50.1 - 2026-12-11
+
+### Improvements
+
+- Pressing a member's position mark selects its Collocation, and dragging the mark moves that member in the same press. A single click on a mark selects the Collocation and keeps it selected. Previously the Collocation had to be selected first, and a drag on a mark of an unselected Collocation moved the map instead.
+
+### Fixes
+
+- Pressing Escape to finish editing a Collocation keeps the changes made while it was selected, such as moved member positions. Previously Escape undid them all, so dragged member marks jumped back to where they started.
+
+### Under the hood
+
+- Updated tactical-draw to 0.42.1, the MapLibre adapter to 0.18.10 and the map sheet to 0.10.5.
+
 ## 1.50.0 - 2026-12-10
 
 ### New
