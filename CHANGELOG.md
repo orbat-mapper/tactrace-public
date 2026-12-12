@@ -3,6 +3,12 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.51.0 - 2026-12-12
+
+### New
+
+- **Search the Map**: typing in the command palette now finds Items, Units, Pages, Layers, Graphic Groups and Collocations on every Page of the Map, listed around the matching commands, and tolerates typos and partial words. Items match on their name, the Text Amplifiers T, M, F, AA, G and H, and the text of a Note. Picking a result switches to its Page, selects it and brings it into view, zooming in from far out only as far as needed to show the Page's content. Start with **>** to search commands only.
+
 ## 1.50.1 - 2026-12-11
 
 ### Improvements
