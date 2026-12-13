@@ -3,6 +3,21 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.52.0 - 2026-12-13
+
+### New
+
+- **Basemap color** (experimental): **Adjust color** in the basemap picker grades the map's colors. Pick a look such as Muted to make symbols stand out, or Dusk, Night, Night vision, Night mode, Thermal or Red light to set a scene. Fine-tune brightness, contrast, saturation, gamma, tint, sharpen, vignette and grain, or hold **Hold to compare** to see the original. A look applies to the basemap only, or to the whole map, symbols included. It is remembered on this device, saved with a Page's own basemap, and drawn in Image Export. CRT, Amber CRT, Comic, Old paper, VHS, Glitch and Heat haze are there just for fun. On a phone, pick a look under **Settings → Basemap color**.
+- **Change type**: the **Details Panel** of a placed control measure offers the other types its points fit, so a measure can become another kind without being redrawn. The change is one undo step and is kept when the Map is saved. Doctrinal control measures and Generic Graphics do not change into each other.
+
+### Improvements
+
+- Picking an Item, Unit, Graphic Group or Collocation in Map Search plays a short ring around it once the map comes to rest, so it stands out from its neighbours. With reduced motion the ring only fades.
+
+### Under the hood
+
+- Updated control-measures to 0.50.0, tactical-draw to 0.42.2 and the MapLibre adapter to 0.18.11.
+
 ## 1.51.0 - 2026-12-12
 
 ### New
