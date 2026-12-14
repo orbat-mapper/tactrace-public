@@ -1,0 +1,93 @@
+TacTrace License
+
+Copyright (c) 2026 ORBAT Mapper. All rights reserved.
+
+TacTrace (the "Software") is proprietary software. Its source code is not
+published. This license covers the Software as distributed by the copyright
+holder: the hosted web application and the downloadable builds, including the
+single-file HTML build. Subject to the terms below, the copyright holder grants
+you a free, non-exclusive, non-transferable, worldwide license to do the
+following.
+
+1. Use
+
+   You may use the Software free of charge, for any purpose, as an individual
+   or on behalf of an organization, including government, military, academic
+   and commercial organizations.
+
+2. Modification for personal and internal use
+
+   You may modify your copy of the Software. You may use a modified copy only
+   yourself or within your organization, including on your organization's
+   internal network. "Within your organization" includes its employees,
+   members and contractors working on its behalf. A modification must remain
+   part of a modified copy of the Software.
+
+3. Sharing and hosting unmodified copies
+
+   You may share unmodified copies of the Software with any person or
+   organization. Any copy you share must be complete and unaltered, including
+   this license and all copyright and third-party notices. You may include
+   such copies, free of charge, with paid services, courses or equipment, as
+   long as you do not charge for the Software itself.
+
+   You may also host an unmodified copy for the public, on these conditions:
+
+   a. access to the Software is free, with no fee, paywall or required
+      account; and
+   b. the site does not present itself as the official TacTrace site, and it
+      links to the official site at https://tactrace.orbat-mapper.app.
+
+4. Restrictions
+
+   Unless the copyright holder has given you written permission, you may not:
+
+   a. distribute, publish, host or share a modified copy of the Software
+      outside your organization;
+   b. sell, rent or license the Software, or charge for copies of it or for
+      access to it;
+   c. package the Software, modified or not, as an app-store app, desktop
+      application, browser extension or similar product;
+   d. use the Software's code, or any part of it, in other software;
+   e. remove or alter any copyright notice, license text or third-party
+      notice; or
+   f. use the name "TacTrace" or its logo for a modified copy, or present a
+      modified copy as an official version of TacTrace.
+
+5. Third-party components
+
+   The Software includes third-party components under their own licenses,
+   such as the MIT, BSD and SIL Open Font licenses. Their notices are included
+   with the Software. Those licenses govern those components, and nothing in
+   this license limits the rights they give you.
+
+6. Your content
+
+   This license covers the Software, not what you make with it. You keep all
+   rights to the maps, data and other content you create with the Software.
+   The copyright holder claims no rights to it.
+
+7. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+8. Termination
+
+   If you break these terms, your rights under this license end automatically.
+   They are restored if you correct the breach within 30 days of learning of
+   it, unless the copyright holder has told you in writing that they are not.
+
+9. Changes to this license
+
+   The copyright holder may change these terms. The current terms are the
+   ones published on the Licenses page of the official site,
+   https://tactrace.orbat-mapper.app/licenses, and they apply to all copies of
+   the Software from the time they are published there.
+
+For permission beyond this license, contact orbat-mapper@proton.me.
