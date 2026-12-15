@@ -3,6 +3,12 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.53.0 - 2026-12-15
+
+### New
+
+- **License**: TacTrace now has a license. Anyone may use it for free, modify it for their own or their organization's use, share unmodified copies, and host an unmodified copy publicly if access is free and the site links to the official one. **About** summarizes what it allows; the new **Licenses** page has the full text, which may change over time, and the licenses of the open-source software TacTrace includes.
+
 ## 1.52.0 - 2026-12-13
 
 ### New
