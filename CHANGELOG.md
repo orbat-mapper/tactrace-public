@@ -3,6 +3,28 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.54.0 - 2026-12-18
+
+### New
+
+- **Label placement**: place a symbol's text labels beside, above, below or at the corners of its frame, turned to read up or down or upside down, and aligned the way atlas maps set them. **Settings → Label placement…** sets how every symbol on the Map draws its labels: start from a preset, West Point, after the West Point atlas maps, or Front line, which labels hostile units differently from friendly ones, and drag labels around a sample symbol with your own text, put them in order, change the font, size and spacing, wrap long labels onto more lines, or anchor labels on the frame's outline or its bounding box. Any style can place hostile, neutral or unknown symbols' labels their own way: pick the identity above the sample. A single symbol can place its labels its own way on the **Placement** tab of its **Text amplifiers** dialog. The West Point preset sets a regiment beside its division as “56 ⊠ 18”, and any style can do the same under **Unit and parent**. Labels you don't place stay where they always were. Placement is saved with the Map, can be undone, and is drawn in Image Export, map-sheet PDFs and KMZ.
+- **Show in Layers**: find the selected items in the **Layers Panel**. Press **Shift+L**, or pick **Show in Layers** from the map's context menu or the **Details Panel**'s **More actions**: the Layers tab opens with each item's Layer, group and Collocation unfolded, and its row scrolls into view and flashes.
+- **Trip Wire**: a new protection line control measure, a line with a “t” above its middle, drawn in the unit's identity color. MilX files with Trip Wires now import them.
+
+### Improvements
+
+- Label placement can size one label on its own, such as a designation set larger than the labels under it, and join labels on one line with a slash between them, as in “A/2-13”: drop a label on either end of another, or turn on **Same line as previous**. A single symbol can scale all its labels with **Label size** on its **Placement** tab, or give one label a size of its own. A symbol's own placement now survives switching the Map's style away and back.
+- The **Text amplifiers** dialog is redesigned around one live preview beside its controls, with **Fields** and **Placement** tabs. Click a label on the preview to edit its text, including each part of a row such as “A/2-13”. The common fields come first and the rest fold under **Additional fields**, the standard positions diagram moves into a popover, and the buttons at the bottom stay in view. On a phone the preview sits beside the controls when held sideways and shrinks while you type when held upright.
+
+### Fixes
+
+- Hovering a Collocation's members in the **Details Panel** no longer leaves their outline on the map. Previously, selecting the Collocation or clicking a member row swapped the panel under the pointer and the outline stayed through zooms, Page switches and a dissolve.
+- Changing **Label placement** redraws a selected symbol as soon as the dialog closes. Previously it kept its old labels until it was deselected; the same went for a selected symbol when the Halo setting changed.
+
+### Under the hood
+
+- Updated control-measures to 0.51.0, tactical-draw to 0.42.3 and the MapLibre adapter to 0.18.12.
+
 ## 1.53.0 - 2026-12-15
 
 ### New
