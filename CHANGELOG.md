@@ -3,6 +3,26 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.55.0 - 2026-12-19
+
+### New
+
+- **Range graphics**: Range, Range Rings and Range Sector sit beside Distance and Area in the **Measurement** menu on both toolbars. Range Rings and Range Sector draw as translucent bands. The **Details Panel** shows their distances in the graphic's unit and azimuths in degrees true; type an exact value to move the graphic, as one undo step. **R** draws the last one picked again.
+
+### Improvements
+
+- **Label placement** explains its designation split more plainly: the setting is now **With a Higher Formation**, and says the Unique Designation moves only on symbols that have one, as West Point sets a regiment of the 18th Division as “56 ⊠ 18” but a lone regiment as “⊠ 56”.
+- Boundary and other line unit labels sit a little further from the echelon glyph, so parentheses no longer cut into it when zoomed out.
+
+### Fixes
+
+- Point control measures keep their own label layout under every **Label placement** style. Previously a style could move their labels like a unit's.
+- Dragging a Circle, Sector or Radar Search Doctrine, by its center or its body, keeps its size. Previously it shrank or grew when moved north or south.
+
+### Under the hood
+
+- Updated control-measures to 0.53.0, tactical-draw to 0.44.0 and the MapLibre adapter to 0.18.14.
+
 ## 1.54.0 - 2026-12-18
 
 ### New
