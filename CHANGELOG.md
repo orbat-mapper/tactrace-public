@@ -3,6 +3,19 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.55.1 - 2026-12-20
+
+### Fixes
+
+- Dragging a graphic on the globe keeps its size and shape, and its transform box and highlight outline stay straight there.
+- Pins over 3D terrain sit on the ground again.
+- Boxed labels fit their text again, and their corners shrink to suit small text.
+- Range Rings keep their outer ring when the radius point falls just short of it.
+
+### Under the hood
+
+- Updated control-measures to 0.54.0, tactical-draw to 0.45.0 and the MapLibre adapter to 0.19.0.
+
 ## 1.55.0 - 2026-12-19
 
 ### New
