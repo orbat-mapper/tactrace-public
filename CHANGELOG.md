@@ -3,6 +3,12 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.56.1 - 2026-12-22
+
+### Improvements
+
+- On phones, the basemap button is back at the top right of the map. It opens and closes the **Basemaps** panel.
+
 ## 1.56.0 - 2026-12-22
 
 ### New
