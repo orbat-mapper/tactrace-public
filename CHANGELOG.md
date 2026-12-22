@@ -3,6 +3,74 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.56.0 - 2026-12-22
+
+### New
+
+- **MapBundles**: open a `.mapbundle` file, or its address, to use the map styles inside it, offline included. Its styles appear in the **Basemaps** panel under the bundle's name, and in the **Basemap** menus. Choose **Add map source…** in the panel, or drop the file on the map. **Zoom to coverage** takes you to its area. A bundle stays open until you reload. Its elevation data is used for terrain and terrain analysis, unless an elevation archive is in use; then TacTrace offers it.
+- **Potential B-29 bases, 1944**: a new example in the gallery, redrawn from the U.S. Army Air Forces official history with the range tools: a radius of action of 1,600 nautical miles from Chengtu, Kharagpur, Ceylon, Luzon, Saipan, Darwin and the Aleutians, drawn with Range Sectors, Range Rings and a Range.
+- **Victory over Japan**: a new example in the gallery, redrawn on the globe from General Marshall's 1945 report: the territory and waters Japan still held, the limit of its farthest advance, and the Allied supply lines and offensives as branching Flow Arrows, over an Atlas basemap with a color filter that matches the print.
+- **Ellipse**, **Arc**, **Corridor** and **Orbit**: four new Generic Graphics. Draw an Ellipse or Arc with two clicks, the center and the end of its long axis, then drag its grips to set each radius. A Corridor follows a centerline at a set width, and an Orbit is a racetrack between two points.
+- **Launch Area**, **Defended Area** and **Ship Area of Interest**: the elliptical maritime control areas of MIL-STD-2525E. Launch and Defended Areas have a **Doctrinal color** option, which draws them in the orange or gray the standard allows, over a transparent fill.
+
+### Improvements
+
+- The basemaps behind the separate button at the top right of the map are now in the **Basemaps** panel, under **Browse online basemaps**, on phones too. Search them, or filter by provider, category and type (vector or raster), and hide those that need a key you haven't entered. Try as many as you like, and click a selected one again to turn it off: those on the map when you leave the catalog stay listed in the panel and the **Basemap** menus until you remove them, one by one or with **Clear online basemaps**. If one needs a provider's key, TacTrace asks for it there; keys you have entered before still work.
+- Online labels, traffic, railway and trail layers, marked **Background** in the catalog, draw over the basemap, listed in the panel to hide, reorder or remove, and stay when you pick another basemap. The switch for stacking basemaps is gone.
+- The basemap picker is now a **Basemaps** panel that stays open while you use the map, so you can compare basemaps in several places. It opens above its button, moves to the other side while the Details Panel is showing there, and steps aside on narrow windows. Each archive and bundle is listed once, with its settings, and its **Style** is picked the same way for both. The slider that fades the basemap and backgrounds together is called **Overall opacity**. **Save look to page…** is in the **⋯** menu at the bottom of the panel.
+- A vector PMTiles archive is now a basemap: it is shown when you add it, listed in the **Basemaps** panel and the **Basemap** menus, and replaced when you pick another. To draw one over another basemap instead, choose **Show as background** in its **⋯** menu. Raster archives, and vector archives you added earlier, stay backgrounds.
+- When the basemap is a file that needs opening again after a reload, a notification offers to open it.
+- **Add map source…**, in the **Basemaps** panel, opens a dialog just for adding: drop PMTiles archives and MapBundles on it, choose them, or give an address. It explains what each becomes. You can also drop them on the panel.
+- The **PMTiles** menu is now **Map sources**, with **Open PMTiles or MapBundle…** and **Basemaps…**. **Map flavor** in the map's right-click menu is **Map style**.
+- **Load configuration…** moved to the **File** menu.
+- The **Basemaps** panel lists every PMTiles archive and MapBundle you have added, not only backgrounds: choose one as the basemap, change its style, and zoom to, reorder or remove a source. On phones the panel is a sheet, opened with **Settings › Basemap › Browse & customize…**, with everything the panel has: basemap previews, sources, opacity, fade, color and what the Page saves.
+- A map source on the map that covers nothing in view says so in its row, with a **Zoom to it** button, instead of leaving the map empty without a word.
+- A map source that isn't open says why in its row, with a button to allow access, select the file again or retry the server.
+- TacTrace asks whether a PMTiles archive holds imagery or elevation data before drawing it, when its tiles could be either. Files added together get one question. Elevation data no longer appears as colored noise first, and the **Elevation archive** checkbox for addresses is gone.
+- The **Basemaps** panel has an **Elevation data** section when there is more than one source: choose online data, your elevation archive or an open MapBundle's own for 3D terrain, hillshade and terrain analysis. The archive's state and **Remove** are there too, and the **Terrain** menu sets the same choice.
+- Switching to online elevation data keeps your elevation archive. The **Terrain** menu offers **Use online elevation data** while you have an archive, and then the archive by name to switch back, without finding the file again where the browser still has access to it. The choice is kept when you reopen TacTrace; only removing the archive forgets it.
+- Adding map sources shows fewer notifications: none while the **Basemaps** panel is open and shows the new source, and otherwise one short one, also for several files, with **Undo**. **Undo** takes the source away and puts back the basemap and elevation data that were in use before.
+- A PMTiles archive that can't be opened is no longer left in the list. Its address stays in the field to try again, with the reason below it.
+- Removing a map source or elevation archive can be undone from the notification, without finding the file again.
+- Adding a file or address that is already listed chooses it, instead of listing it twice.
+- The **Atlas options** are directly under the basemap cards in the **Basemaps** panel. The line at the bottom says whether the Page saves this basemap, with **Save to page**, or **Revert** and **Update page** once you show another; **Use on all pages** and **Remove from page** are in its **⋯** menu.
+- A raster basemap, such as **Norgeskart Topo**, says which basemap it is drawn over, as that one still shows where the raster has no tiles. Change it with **Beneath** in its row.
+- Stack raster basemaps, such as maps of different countries: **Show as background** in a raster's **⋯** menu draws it over the basemap, and it stays when you pick another. **Use as basemap** turns it back. Each online background has its own **Opacity**, so the maps beneath show through, and a Page that saves its basemap saves it too.
+- The line at the bottom of the **Basemaps** panel names the basemap the Page saves once you show another, so you know what **Revert** brings back.
+- Basemap names are shown in full, beneath their previews, and **Fade toward** shows only while **Overall opacity** is below 100%.
+- Change the order of backgrounds with arrows in their rows, instead of in the **⋯** menu.
+- With more than three basemaps added, the **Basemaps** panel lists those you have used since it opened, and **Show all** lists the rest.
+- Halos, terrain, the Grid and map navigation saved with a Page now offer **Update page** and **Revert**, as the basemap does, instead of **Save to page** and **Back to saved**.
+- The back button stays in view while you scroll **Browse online basemaps** and the **Color** and options views.
+- In the **Color** and options views of the **Basemaps** panel, Escape goes back to the basemaps before it closes the panel.
+- A **Sector** whose inner point sits on its anchor is a pie slice, and one whose edges share an azimuth is a full ring. A viewshed on either looks over all the ground it draws.
+- Turning or scaling a **Sector** or **Range Sector** with the transform box keeps its sweep and radii.
+- Importing a MilX layer brings in its ellipses, and keeps the hatched fills of free-drawn shapes and shapes drawn without an outline.
+- Range Rings and Range Sectors can run their labels along the ring, or bend them to it.
+- Saving a basemap from a PMTiles archive or MapBundle to a Page now tells you that only its name is saved, and that others need it open. Where it is missing, TacTrace names it and offers **Open file…**; opening it shows the basemap as the Page saved it, in the saved MapBundle style.
+
+### Fixes
+
+- When a basemap can't be reached, the map keeps the one it has, instead of going blank first.
+- Picking a basemap while an online raster basemap is showing replaces it, instead of changing the map hidden beneath it.
+- The **Viewshed** tool draws its circle without a fill, even after you have drawn a filled shape, so the fill no longer hides the viewshed.
+- Two vector PMTiles archives with the same theme both show their road shields and icons.
+- The labels in the FM 3-90 **Area defense** demo are readable on dark and satellite basemaps.
+- Pressing a button in a notification no longer closes the dialog behind it.
+- On phones, notifications no longer cover the toolbars, and those about map sources have a close button.
+- Moving through the map sources with the arrow keys no longer opens the browser's file picker. A basemap whose file needs opening again has a button for it.
+- After you answer what a PMTiles archive holds, the keyboard is back at **Add map source…** instead of the top of the app.
+- **Retry** works for an elevation archive whose address carries a signature.
+- Screen readers announce the basemap and background opacity sliders by name.
+- When a PMTiles archive can't be read from its server, TacTrace says why, such as that the server could not be reached, instead of blaming the file.
+- Drawing or editing a long-range **Range Sector** no longer swaps its edges or turns it into an almost full circle.
+- An air corridor dropped from the graphics browser gets a width that suits the zoom, instead of closing up into a line when zoomed out.
+- Terrain analyses of an area follow it while its width or size is dragged, not only once you finish.
+
+### Under the hood
+
+- Updated control-measures to 0.56.0, tactical-draw to 0.46.0 and the MapLibre adapter to 0.20.1.
+
 ## 1.55.1 - 2026-12-20
 
 ### Fixes
