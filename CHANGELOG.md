@@ -3,6 +3,18 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.57.0 - 2026-12-23
+
+### New
+
+- **Atlas colors**: set the color of the land, the water, and the coasts and rivers on the Atlas basemap, in **Atlas options** in the **Basemaps** panel. Start from **Vintage** (cream land, slate blue water) or **Grayscale**, or choose your own. Names, borders and elevation bands follow the land color, so dark land works too. The colors are saved with a Page that saves its basemap.
+
+### Fixes
+
+- MilX archives (`.milxlyz`) zipped again on a Mac now import. Previously the hidden files macOS adds stopped the import.
+- Maps saved on the globe now open reliably. Previously one could sometimes fail to open with "Style is not done loading", most likely in a slow or busy tab.
+- **Export Image** works on the globe again when **Optimize map detail** was left on from an earlier export. Previously the export was refused, and the setting could not be turned off.
+
 ## 1.56.1 - 2026-12-22
 
 ### Improvements
