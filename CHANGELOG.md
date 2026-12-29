@@ -3,6 +3,85 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.60.0 - 2026-12-29
+
+### New
+
+- Describe a Map: choose **Add description** under its name in the **Layers** tab. The text is saved in the Map File.
+- Rename the flag images you have added, and remove those no symbol uses. Choose **Manage flag images…** in the flag list.
+
+### Improvements
+
+- The examples now show their description from the gallery under the Map's name, followed by notes on the source where there are any.
+- Set the flag of several symbols at once. Select them and choose a flag under **Flag** in the **Details Panel**, or change how their flags look under **Flag style**. It is one step to undo.
+- The Chinese Spring Offensive, 1951 example now has an ORBAT for each side. Open the **ORBAT** tab to see how the units on the map fit into corps and army groups. A division shown on both 22 and 30 April is one Unit there, so a change to it shows in both places.
+- A flag image you add is now listed under the name of its file.
+- A flag image now stays in the Map when no symbol uses it, instead of disappearing.
+- Flags beside the frame can be a pennant, a triangle that points right. Choose **Pennant** under **Shape**.
+- Block Arrows have a **Rear style**, as Flow Arrows do: flat, notched, rounded or open.
+- The ticks of a Ticked Line can be centered on the line, as on a map's railroad. Choose **Centered** under **Tick side**.
+- Set **Base line width** to make a Ticked Line heavier than its ticks. The Chinese Spring Offensive, 1951 example now draws its lines this way, as on the original map.
+- When the sidebar is narrow, only the open tab shows its name and the others show their icons. Previously every name was cut off.
+- The app menu now offers just **Light** and **Dark**. TacTrace still follows your system's theme until you choose one, and the command palette can go back to it.
+- **Load configuration…** is now at the bottom of the start page.
+
+### Fixes
+
+- Suspect symbols with **Fill visible** turned off now have amber lines. Their color was missing before.
+- Selecting a symbol and then something else no longer adds an **Edit symbol** step to undo when you changed nothing.
+- The **Details Panel** no longer scrolls sideways when several symbols are selected. The row of align buttons that ends with **Collocate** now wraps when there is no room for it.
+- The Chinese units in the Chinese Spring Offensive, 1951 example were marked one echelon too high. A Chinese army was the size of a corps, so the armies are now marked XXX and the army groups XXXX.
+- Clicking the option already chosen in the settings of a **Viewshed** no longer clears it.
+
+## 1.59.0 - 2026-12-26
+
+### New
+
+- **Show flags**: turn off every flag on the Map at once under **Flag style…** in Settings. The symbols keep their flags and settings, so you can bring them back at any time. The choice is saved with the Map and followed by exports.
+
+### Fixes
+
+- The legend of the Chinese Spring Offensive, 1951 example lines up with its samples when you open its Map File in the standalone version. Previously the text ran under them.
+
+## 1.58.1 - 2026-12-26
+
+### Improvements
+
+- The Chinese Spring Offensive, 1951 example is closer to the original map. It now has the division and corps boundaries, all five UN defense lines and a legend. Chinese and North Korean units are red boxes marked PLA or NK, units shown on 30 April have a pale blue fill, and some positions of that date are corrected.
+
+### Fixes
+
+- The **Country** text of a symbol now shows on units, aircraft, spacecraft, ships and submarines too, at the top right of the frame as in MIL-STD-2525E. It used to be missing there, and on other symbols it showed only beside other text.
+
+## 1.58.0 - 2026-12-25
+
+### New
+
+- **Flags on symbols**: show whom a unit belongs to with a country's flag, NATO's, the UN's or an image of your own. Choose it under **Flag** in the **Details Panel**. Under **Flag style…** in Settings, set how all flags on the Map look: beside or inside the frame, at which side or corner and how large, and square, rounded, round or a shield. A symbol can have a look of its own. Flags are saved with the Map and drawn on pins and in PNG, KMZ, SVG and PDF exports. The standalone version has every flag built in, so they work offline too.
+- **Map styles by address**: use a map server of your own, or any other MapLibre style. Choose **Add map source…** in the **Basemaps** panel and enter the address of the style. It becomes the basemap and stays in the list on this device. A Page that saves it saves only its name, never the address or a key in it. If its server is down when you open TacTrace or the Page, choose **Retry** in the list once it is back.
+- **Ticked Line**: a new Generic Graphic, a line with evenly spaced ticks on one side, as maps often mark a defended position. Set the length, spacing and angle of the ticks, or drag the grip on one of them to change the length. **Reverse direction** moves the ticks to the other side. Turn on **Ticks at the ends** for a comb shape, with a tick right on each end of the line.
+- **Chinese Spring Offensive, 1951**: a new example in the gallery, redrawn from the U.S. Army's official history of the Korean War: the Chinese drive on Seoul in April 1951, with Ticked Lines where it was stopped and flags for the nine countries shown on the UN side.
+
+### Improvements
+
+- The Battle of Antietam example now marks the Confederate guns with small combs, as the West Point atlas does, instead of artillery symbols.
+- The Victory over Japan example has smoother arrows that follow the Allied routes on the original map more closely.
+- The address of a PMTiles archive in **Add map source…** must now end in `.pmtiles`, apart from a query. Any other address is taken for a map style.
+- There is now one place for basemaps, the **Basemaps** panel, instead of several menus that each had a part of it. Open it with the button on the map, or with **Basemaps…** under **View** in the app menu, in Settings, or in the command palette. The Atlas options, the basemap color and what the Page saves are now only there.
+- For a quick switch, right-click the map, or press and hold on a touch screen, and pick one under **Basemap**. **Map style** is gone from that menu; use **Style** in the panel instead.
+- **Open PMTiles or MapBundle…** is now under **File** in the app menu.
+- Map files made by hand or by a script could hold text, pin, circle, line, arrow, rectangle and polygon annotations that TacTrace kept but never showed. They are now left out when you open such a Map, and TacTrace tells you how many. Use the shapes in the **Annotations** tool instead, which are saved in another way and are not affected.
+- Map Files made by hand or by a script can now leave out fields with an obvious value: whether an Item, a Layer or a Graphic Group is visible or locked, the opacity of a Layer, or the Atlas options of the basemap a Page saves. Previously TacTrace refused to open the whole Map.
+
+### Fixes
+
+- An SVG image whose file states no width and height, or only one of them, now shows on the map and in exports. Previously it was added to the Map but stayed invisible in Chrome and Edge, and one with only a width or a height could not be added in Safari. Maps already saved with such an image show it when you open them.
+- Pressing Escape to close a menu, list or dialog now closes only that. Previously it could also discard an unfinished edit on the map, or clear the selection.
+- PNG exports always show every Collocation. Previously one was missing now and then.
+- Undoing or redoing a paste leaves the rest of the Map as it is. Previously it also took back what you had changed for the whole Map since, such as **Label placement**, **Echelon sizes** or the names of the Map and its Pages.
+- Pasting the same image from another Map more than once saves it only once, so the Map File stays smaller.
+- The standalone version now accepts SVG images in browsers such as Safari that refused them with "The I/O read operation failed" when it was opened as a file.
+
 ## 1.57.0 - 2026-12-23
 
 ### New
