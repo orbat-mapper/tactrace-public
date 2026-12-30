@@ -3,6 +3,23 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.61.0 - 2026-12-30
+
+### New
+
+- **Clip to land**: draw a rough shape over a country or an island and have it end at the coast. Turn it on in a layer's **⋯** menu, and the basemap's own water covers what lies at sea, at every zoom. The shape itself isn't cut, so it stays easy to edit. The layer is then below all others and under the basemap's roads and labels, and it fades and changes color with the basemap. Text and symbols in it stay on top. It works on Atlas, Phosphor and most other vector basemaps; on satellite imagery the layer is drawn whole. Exported images are clipped as on the map. Transparent images, PDF and SVG map sheets, KML, KMZ and ORBAT Mapper scenarios have no water to cover the shape, so they carry it whole, and the export says so.
+- A new example, **The Norse Pirates, 750–1000**: the Viking raids, settlements and portage routes redrawn from the West Point atlas. Every raiding route is a Split Arrow, and one of them branches from Norway to Ireland, Iceland, Greenland and Vinland. The settlements are rough areas that **Clip to land** ends at the coast.
+
+### Improvements
+
+- TacTrace remembers the MapBundles you open, as it does PMTiles archives. The one whose basemap or elevation data was in use opens again by itself when you come back, in the same style. If the browser must ask before reading the file, the basemap you had before shows until you choose **Allow access**. The others stay listed in the **Basemaps** panel, ready to open. Firefox and Safari don't keep access to files, so choose **Select file…** there. The standalone file still keeps bundles only until you reload.
+- PMTiles files you drop on the map are remembered too, and refusing access to a file once no longer makes TacTrace forget it.
+
+### Fixes
+
+- Lines close to a text label are easier to select. A label used to take clicks well outside its text; now it is selected only when you click on the text, and where a label and a line overlap, the one nearest the pointer is selected.
+- Exports to KML, KMZ, PDF and SVG map sheets now leave out what is in a hidden group, as the map does. ORBAT Mapper scenarios treat it as hidden.
+
 ## 1.60.0 - 2026-12-29
 
 ### New
