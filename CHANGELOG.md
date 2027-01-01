@@ -3,6 +3,27 @@
 What changed in each TacTrace release, newest first. Downloads are on the
 [Releases](https://github.com/orbat-mapper/tactrace-public/releases) page.
 
+## 1.62.0 - 2027-01-01
+
+### New
+
+- **Large frame text**: draws the text inside a unit's frame (AA) larger, and widens the frame to fit, so an army can read **EIGHTEENTH** as on a printed campaign map. Turn it on for a land unit with text in its frame, in the Details Panel, in **Text amplifiers**, or for several selected symbols at once, and set the size of the text with **Frame text size**. It is saved with the Map and kept in image, map sheet and KMZ exports.
+- **Sea depths** on the Atlas basemap: tints the sea in slight steps below 200 m, 2,000 m and 4,000 m, as the elevation bands do the land. Turn it on under **Show** in **Atlas options** in the Basemaps panel. The tints follow your water and coast colors.
+- A new example, **Philippine intelligence coverage, 1943–1945**: the guerrilla commanders' intelligence nets redrawn from General MacArthur's official reports. Each island group is a rough area that **Clip to land** ends at the coast.
+
+### Improvements
+
+- The **World War II Asia-Pacific**, **Sicily** and **Barbarossa** examples have a lighter sea and show its depths.
+- The **Campaign in the West, 1940** example has the same muted vintage colors as the other West Point maps.
+- The **Antietam**, **Asia-Pacific**, **Sicily** and **Barbarossa** examples are redrawn in those muted colors too, and the **Minard** example stands out on a gray basemap.
+- The **Campaign in the West**, **Barbarossa**, **Sicily** and **Asia-Pacific** examples name their armies in wide frames, as the West Point maps do, and units that overlapped have moved apart.
+- **Duplicate** in **Maps on this device** now tells you when the copy leaves out Items this version of TacTrace can't show. Before, it left them out without a word.
+
+### Fixes
+
+- A Map holding a control measure of a kind this version of TacTrace doesn't know now opens without it and tells you how many were left out. Before, the whole Map failed to open, or one of its pages couldn't be shown. A Map on this device that holds one isn't opened, so nothing is lost by saving over it; choose **Duplicate** in **Maps on this device** to get a copy without it.
+- Dragging, drawing and reshaping work again on a Map with a visible latitude/longitude grid and grid snapping on. Before, a drag could stop with an error and leave the item where it was.
+
 ## 1.61.0 - 2026-12-30
 
 ### New
